@@ -37,10 +37,12 @@ public class MyObjects {
         // output
         System.out.println(max.breed + "'s name is " + max.name + " and color is "+ max.color);
         max.bark(max.name);
-
+        System.out.print("My shopping List:\n\tBread\n\t\"Organic\"Mik\n\tApples\\Pears");
         //dog2
         System.out.println(newMark.breed + "'s name is " + newMark.name + " and color is "+ newMark.color);
         newMark.bark(newMark.name);
+        int a=10, b=20, c = 30;
+        System.out.println(a + b +c);
 
 
     }
